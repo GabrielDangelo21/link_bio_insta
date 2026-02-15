@@ -4,7 +4,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Link na Bio | Premium Design</title>
+    <title>Bela Viagem | Link na Bio</title>
+    <meta name="description"
+        content="Agência de viagens especializada em pacotes personalizados, corporativos e destinos internacionais like Europa, EUA e Ásia.">
+
+    <!-- Open Graph / Facebook / WhatsApp -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bela-viagem.com/">
+    <meta property="og:title" content="Bela Viagem | Link na Bio">
+    <meta property="og:description"
+        content="Agência de viagens especializada em pacotes personalizados, corporativos e destinos internacionais.">
+    <meta property="og:image" content="https://bela-viagem.com/Bela%20Viagem%20arte.jpg">
+
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Inter -->
@@ -20,7 +31,7 @@
         }
 
         body {
-            font-family: 'Montserrat', sans-serif;
+            font-family: 'Inter', sans-serif;
             background-color: var(--brand-blue);
             color: var(--brand-white);
             margin: 0;
@@ -28,10 +39,9 @@
         }
 
         p {
-            font-family: "Alegreya Sans", serif;
-            /* Tenta Times New Roman, se não tiver, usa uma serif genérica */
-            font-size: 18px;
-            /* Tamanho da fonte */
+            font-family: 'Inter', sans-serif;
+            font-size: 16px;
+            /* Adjusted size for better readability */
         }
 
         /* Animated Profile Border */
@@ -114,30 +124,36 @@
             <h1 class="text-3xl font-bold mb-2 tracking-tight" style="color: var(--brand-white);">
                 Bela Viagem
             </h1>
-            <p class="text-lg opacity-70 font-light" style="color: var(--brand-white);">
-                🌎 Agência de Viagens Especializadas</br></br>
-                ✈️ Pacotes personalizados para sua próxima aventura!</br>
-                🗺 Destinos: Brasil, Europa, Estados Unidos, Ásia</br>
-                💼 Pacotes corporativos e eventos</br></br>
-                📍 Atendemos em todo Brasil e no exterior
-            </p>
+            <div class="text-lg opacity-80 font-light space-y-2 leading-relaxed" style="color: var(--brand-white);">
+                <p>🌎 Agência de Viagens Especializada</p>
+                <p>✈️ Pacotes personalizados para sua próxima aventura!</p>
+                <p>🗺 Destinos: Brasil, Europa, Estados Unidos, Ásia</p>
+                <p>💼 Pacotes corporativos e eventos</p>
+                <p>📍 Atendemos em todo Brasil e no exterior</p>
+            </div>
         </header>
 
         <!-- OS BOTÕES (Lista Vertical de Cards) -->
         <div class="w-full space-y-4">
 
-            <!-- Card 1 -->
+            <!-- Card 1 (WhatsApp - Destaque) -->
             <a href="https://api.whatsapp.com/send/?phone=5511910456069&text=Bem-vindo%28a%29+%C3%A0+Bela+Viagem%21&type=phone_number&app_absent=0&utm_source=ig"
-                class="group block reveal" style="animation-delay: 200ms;">
-                <div class="relative glass rounded-2xl p-4
-                transition-all duration-300 transform group-hover:scale-[1.02] overflow-hidden">
+                class="group block reveal relative" style="animation-delay: 200ms;">
+
+                <!-- Background Glow Effect for WhatsApp -->
+                <div
+                    class="absolute inset-0 bg-green-500 rounded-2xl blur opacity-20 group-hover:opacity-40 transition duration-500 animate-pulse">
+                </div>
+
+                <div class="relative rounded-2xl p-4 transition-all duration-300 transform group-hover:scale-[1.02] overflow-hidden border border-white/20"
+                    style="background: linear-gradient(90deg, rgba(37, 211, 102, 0.2) 0%, rgba(255, 255, 255, 0.1) 100%); backdrop-filter: blur(10px);">
 
                     <!-- Linha centralizada -->
                     <div class="flex items-center justify-between">
 
                         <!-- Texto à ESQUERDA -->
                         <h3 class="text-lg font-bold leading-tight" style="color: var(--brand-white);">
-                            WhatsApp
+                            WhatsApp (Atendimento)
                         </h3>
 
                         <!-- Imagem à DIREITA -->
@@ -260,7 +276,7 @@
 
                         <!-- Texto à ESQUERDA -->
                         <h3 class="text-lg font-bold leading-tight" style="color: var(--brand-white);">
-                            Visite nosso site!
+                            Nosso Site Oficial
                         </h3>
 
                         <!-- Imagem à DIREITA -->

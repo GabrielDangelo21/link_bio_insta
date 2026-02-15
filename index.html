@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link na Bio | Premium Design</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --brand-blue: #1C344C;
+            --brand-orange: #DE7461;
+            --brand-white: #F1E9DE;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--brand-blue);
+            color: var(--brand-white);
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        p {
+            font-family: "Alegreya Sans", serif;
+            /* Tenta Times New Roman, se não tiver, usa uma serif genérica */
+            font-size: 18px;
+            /* Tamanho da fonte */
+        }
+
+        /* Animated Profile Border */
+        @keyframes rotate-gradient {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        .animate-rotate-gradient {
+            animation: rotate-gradient 4s linear infinite;
+        }
+
+        /* Glassmorphism Effect */
+        .glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .glass:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 255, 255, 0.25);
+            box-shadow: 0 0 20px rgba(222, 116, 97, 0.1);
+        }
+
+        /* Background Glows */
+        .bg-glow {
+            position: fixed;
+            border-radius: 100%;
+            pointer-events: none;
+            z-index: -1;
+            filter: blur(100px);
+        }
+
+        /* Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: revealAnim 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+        }
+
+        @keyframes revealAnim {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body class="min-h-screen">
+
+    <!-- Fundo com Glows Sutis -->
+    <div class="bg-glow top-[-10%] left-[-10%] w-[50%] h-[40%] bg-[#DE7461] opacity-20"></div>
+    <div class="bg-glow top-[5%] right-[-5%] w-[40%] h-[30%] bg-[#F1E9DE] opacity-10"></div>
+    <div class="bg-glow top-[15%] left-1/2 -translate-x-1/2 w-[60%] h-[20%] bg-[#2C4C6C] opacity-30"></div>
+
+    <!-- Container Principal (Centralizado max-md) -->
+    <main class="max-w-md mx-auto px-6 py-16 flex flex-col items-center">
+
+        <!-- Perfil (Topo) -->
+        <header class="flex flex-col items-center text-center mb-12 reveal" style="animation-delay: 100ms;">
+            <div class="relative w-32 h-32 mb-6">
+                <!-- Borda Fixa Elegante (Sem animação e sem brilho extra) -->
+                <div class="w-full h-full rounded-full p-[2px]"
+                    style="background: linear-gradient(45deg, var(--brand-orange), var(--brand-white));">
+                    <div class="w-full h-full rounded-full flex items-center justify-center overflow-hidden"
+                        style="background-color: var(--brand-blue);">
+                        <img src="/Bela Viagem arte.jpg" alt="Foto de Perfil" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <h1 class="text-3xl font-bold mb-2 tracking-tight" style="color: var(--brand-white);">
+                Bela Viagem
+            </h1>
+            <p class="text-lg opacity-70 font-light" style="color: var(--brand-white);">
+                ✈️ Agência de Viagens <br>
+                🌎 +20 anos voando com você<br>
+                🎟️ Experts em passagens e roteiros personalizados<br>
+                📩 Fale conosco e embarque na sua próxima aventura!<br>
+                Cadastur: 61.523.034/0001-55
+            </p>
+        </header>
+
+        <!-- OS BOTÕES (Lista Vertical de Cards) -->
+        <div class="w-full space-y-4">
+
+            <!-- Card 1 -->
+            <a href="https://api.whatsapp.com/send/?phone=5511910456069&text=Bem-vindo%28a%29+%C3%A0+Bela+Viagem%21&type=phone_number&app_absent=0&utm_source=ig"
+                class="group block reveal" style="animation-delay: 200ms;">
+                <div class="relative glass rounded-2xl p-4
+                transition-all duration-300 transform group-hover:scale-[1.02] overflow-hidden">
+
+                    <!-- Linha centralizada -->
+                    <div class="flex items-center justify-between">
+
+                        <!-- Texto à ESQUERDA -->
+                        <h3 class="text-lg font-bold leading-tight" style="color: var(--brand-white);">
+                            WhatsApp
+                        </h3>
+
+                        <!-- Imagem à DIREITA -->
+                        <div class="relative w-8 h-8">
+                            <div class="w-full h-full rounded-full p-[2px]"
+                                style="background: linear-gradient(45deg, var(--brand-orange), var(--brand-white));">
+
+                                <div class="w-full h-full rounded-full flex items-center justify-center overflow-hidden"
+                                    style="background-color: var(--brand-blue);">
+
+                                    <img src="/Whatsapp.png" class="w-12 h-12 object-contain">
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </a>
+
+
+            <!-- Card 2 -->
+            <a href="https://www.instagram.com/_bela.viagem/" class="group block reveal"
+                style="animation-delay: 200ms;">
+                <div class="relative glass rounded-2xl p-4
+                transition-all duration-300 transform group-hover:scale-[1.02] overflow-hidden">
+
+                    <!-- Linha centralizada -->
+                    <div class="flex items-center justify-between">
+
+                        <!-- Texto à ESQUERDA -->
+                        <h3 class="text-lg font-bold leading-tight" style="color: var(--brand-white);">
+                            Instagram
+                        </h3>
+
+                        <!-- Imagem à DIREITA -->
+                        <div class="relative w-8 h-8">
+                            <div class="w-full h-full rounded-full p-[2px]"
+                                style="background: linear-gradient(45deg, var(--brand-orange), var(--brand-white));">
+
+                                <div class="w-full h-full rounded-full flex items-center justify-center overflow-hidden"
+                                    style="background-color: var(--brand-blue);">
+
+                                    <img src="/Instagram.png" class="w-12 h-12 object-contain">
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </a>
+
+            <!-- Card 3 -->
+            <a href="https://www.facebook.com/profile.php?id=61579618006803" class="group block reveal"
+                style="animation-delay: 200ms;">
+                <div class="relative glass rounded-2xl p-4
+                transition-all duration-300 transform group-hover:scale-[1.02] overflow-hidden">
+
+                    <!-- Linha centralizada -->
+                    <div class="flex items-center justify-between">
+
+                        <!-- Texto à ESQUERDA -->
+                        <h3 class="text-lg font-bold leading-tight" style="color: var(--brand-white);">
+                            Facebook
+                        </h3>
+
+                        <!-- Imagem à DIREITA -->
+                        <div class="relative w-8 h-8">
+                            <div class="w-full h-full rounded-full p-[2px]"
+                                style="background: linear-gradient(45deg, var(--brand-orange), var(--brand-white));">
+
+                                <div class="w-full h-full rounded-full flex items-center justify-center overflow-hidden"
+                                    style="background-color: var(--brand-blue);">
+
+                                    <img src="/Facebook.png" class="w-12 h-12 object-contain">
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </a>
+
+            <!-- Card 4 -->
+            <a href="https://www.tiktok.com/@_bela.viagem" class="group block reveal" style="animation-delay: 200ms;">
+                <div class="relative glass rounded-2xl p-4
+                transition-all duration-300 transform group-hover:scale-[1.02] overflow-hidden">
+
+                    <!-- Linha centralizada -->
+                    <div class="flex items-center justify-between">
+
+                        <!-- Texto à ESQUERDA -->
+                        <h3 class="text-lg font-bold leading-tight" style="color: var(--brand-white);">
+                            TikTok
+                        </h3>
+
+                        <!-- Imagem à DIREITA -->
+                        <div class="relative w-8 h-8">
+                            <div class="w-full h-full rounded-full p-[2px]"
+                                style="background: linear-gradient(45deg, var(--brand-orange), var(--brand-white));">
+
+                                <div class="w-full h-full rounded-full flex items-center justify-center overflow-hidden"
+                                    style="background-color: var(--brand-blue);">
+
+                                    <img src="/TikTok.png" class="w-12 h-12 object-contain">
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </a>
+
+            <!-- Card 5 -->
+            <a href="https://bela-viagem.com/" class="group block reveal" style="animation-delay: 200ms;">
+                <div class="relative glass rounded-2xl p-4
+                transition-all duration-300 transform group-hover:scale-[1.02] overflow-hidden">
+
+                    <!-- Linha centralizada -->
+                    <div class="flex items-center justify-between">
+
+                        <!-- Texto à ESQUERDA -->
+                        <h3 class="text-lg font-bold leading-tight" style="color: var(--brand-white);">
+                            Visite nosso site!
+                        </h3>
+
+                        <!-- Imagem à DIREITA -->
+                        <div class="relative w-8 h-8">
+                            <div class="w-full h-full rounded-full p-[2px]"
+                                style="background: linear-gradient(45deg, var(--brand-orange), var(--brand-white));">
+
+                                <div class="w-full h-full rounded-full flex items-center justify-center overflow-hidden"
+                                    style="background-color: var(--brand-blue);">
+
+                                    <img src="/PaginaWeb.png" class="w-12 h-12 object-contain">
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </a>
+
+        </div>
+
+        <!-- Rodapé Social -->
+        <footer class="mt-16 mb-8 flex flex-col items-center reveal" style="animation-delay: 600ms;">
+            <p class="mt-8 text-[10px] uppercase tracking-[0.2em] opacity-30" style="color: var(--brand-white);">
+                Bela Viagem © 2005
+            </p>
+        </footer>
+
+    </main>
+
+    <!-- Overlay de Fade Inferior -->
+    <div class="fixed bottom-0 left-0 w-full h-32 bg-gradient-to-t from-[#1C344C] to-transparent pointer-events-none">
+    </div>
+
+</body>
+
+</html>
